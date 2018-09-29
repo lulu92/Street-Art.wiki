@@ -1,0 +1,3 @@
+1. It would be able to recognize the street art and list the related information (e.g. location and artist name) from users photo input.
+2. It enables artists to upload the art information and biographies about themselves, which also helps expand our database and keep information up-to-date.
+3. Recommendation system - recommend similar art pieces, sites, and other street art of the same artist to users.
